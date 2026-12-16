@@ -74,7 +74,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 Inter,sans-serif;b
 <header><div class="in">
  <a class="brand" href="../portfolio/">Ma boutique visible</a>
  <h1>Fiche de votre commerce</h1>
- <p>Ces informations servent à créer votre fiche Google Maps, votre WhatsApp Business et votre affiche. Comptez 5 à 10 minutes. Vos réponses restent sur ce téléphone jusqu'à l'envoi.</p>
+ <p>Ces informations servent à créer votre fiche Google Maps, votre WhatsApp Business, votre vidéo et votre affiche. Comptez 5 à 10 minutes. Vos réponses restent sur ce téléphone jusqu'à l'envoi.</p>
 </div></header>
 
 <main>
@@ -82,11 +82,12 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 Inter,sans-serif;b
 
 <section>
  <h2><i>1</i>Votre offre</h2>
- <p class="hint">Ce que vous souhaitez mettre en place.</p>
+ <p class="hint">Ce que vous souhaitez mettre en place. Nous vous donnerons le tarif sur WhatsApp.</p>
  <div class="cards" id="g-offre">
-  <label><input type="radio" name="offre" value="Ma boutique visible (10 000 F)"><b>Ma boutique visible</b><span>Google Maps, WhatsApp Business et affiche · 10 000 F une fois</span></label>
-  <label><input type="radio" name="offre" value="Pack Mon commerce digital"><b>Mon commerce digital</b><span>Visibilité + GESTIO, premier mois de GESTIO offert</span></label>
-  <label><input type="radio" name="offre" value="GESTIO seul"><b>GESTIO seul</b><span>Gestion du commerce · à partir de 10 000 F/mois, installation gratuite</span></label>
+  <label><input type="radio" name="offre" value="Ma boutique visible"><b>Ma boutique visible</b><span>Google Maps, WhatsApp Business, vidéo et affiche</span></label>
+  <label><input type="radio" name="offre" value="Site web"><b>Site web</b><span>Un site à votre nom pour présenter votre commerce</span></label>
+  <label><input type="radio" name="offre" value="GESTIO"><b>GESTIO</b><span>Gestion du commerce, abonnement mensuel</span></label>
+  <label><input type="radio" name="offre" value="Pack Mon commerce digital"><b>Mon commerce digital</b><span>Ma boutique visible et GESTIO ensemble</span></label>
   <label><input type="radio" name="offre" value="Je ne sais pas encore"><b>Je ne sais pas encore</b><span>Nous en parlerons ensemble</span></label>
  </div>
 </section>
@@ -187,8 +188,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 Inter,sans-serif;b
 </section>
 
 <section>
- <h2><i>7</i>Votre affiche</h2>
- <label for="affMsg">Que doit annoncer l'affiche ?</label>
+ <h2><i>7</i>Affiche et vidéo</h2>
+ <label for="affMsg">Que doivent annoncer l'affiche et la vidéo ?</label>
  <textarea id="affMsg" name="affMsg" placeholder="ex. Nouvel arrivage de la Tabaski, -10 % sur les robes jusqu'au 31"></textarea>
  <div class="two">
   <div><label for="couleurs">Couleurs préférées</label><input type="text" id="couleurs" name="couleurs" placeholder="ex. orange et noir"></div>
@@ -279,7 +280,7 @@ function build(o){
   T('Horaires');put(hoursText(o));
   T('Contacts');add('Responsable',o.resp);add('Téléphone',o.tel);add('Autre numéro',o.tel2);add('Gmail',[o.gmail,o.email].filter(Boolean).join(' – '));add('Réseaux',o.fb);
   T('WhatsApp Business');add('Déjà utilisé',o.wab);add('Numéro',o.watel);add("Message d'accueil",o.accueilMsg);if(o.catalogue.trim())put('Catalogue :\n'+o.catalogue.trim());add('Paiements',o.paie);
-  T('Affiche');add('Message',o.affMsg);add('Couleurs',o.couleurs);add('Logo',o.logo);
+  T('Affiche et vidéo');add('Message',o.affMsg);add('Couleurs',o.couleurs);add('Logo',o.logo);
   T('Gestion');add('Notes des ventes',o.note);add('Vente à crédit',o.credit);add('Visite',o.rdv);add('Remarques',o.remarques);
   pend=null;L.push('','Accord pour utiliser ces informations : oui');
   return L.join('\n');
