@@ -1,9 +1,11 @@
-# Ma boutique visible · GESTIO
+# Ancien site Ma boutique visible (gestio) — remplacé
 
-Visibilité sur Internet et gestion des petits commerces (Aboisso, Côte d'Ivoire).
+Depuis le 24/12/2026, Ma boutique visible fait partie du site One Way : https://oneway-ci.vercel.app
 
-- `portfolio/` : présentation commerciale à envoyer aux commerçants (offres, contact WhatsApp ; tarifs donnés sur demande).
-- `formulaire/` : fiche à remplir par le commerçant ; les réponses sont enregistrées dans la base Supabase du projet `gestio` (table `demandes`).
-- `prototype/` : démonstration de GESTIO (ventes, stock, dépenses, crédits clients, bilan), avec des données d'exemple enregistrées sur le téléphone.
+Les pages de ce dépôt ne sont plus que des renvois, pour que les anciens liens continuent de marcher :
+- `/` vers https://oneway-ci.vercel.app/
+- `portfolio/` vers https://oneway-ci.vercel.app/boutique/
+- `formulaire/` vers https://oneway-ci.vercel.app/boutique/fiche/
+- `prototype/` vers https://oneway-ci.vercel.app/boutique/demo-gestio/
 
-Chaque dossier contient une page `index.html` autonome, à ouvrir dans un navigateur.
+Le code du site se trouve maintenant dans le dépôt privé one-way-site.
