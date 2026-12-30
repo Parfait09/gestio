@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant La Source - Ayame | Presentation complete</title>
+  <style>
+    :root {
+      --bg:#f6f2eb; --surface:#fff; --ink:#1b221e; --muted:#5a645e;
+      --primary:#14533b; --primary-dark:#0d3827; --accent:#c77b24;
+      --border:#e2dbd0; --radius:14px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:130px}
+    .demo-banner{background:#fff3cd;color:#5a4000;border-bottom:1px solid #ebd182;padding:8px 14px;font-size:.82rem;text-align:center;font-weight:500}
+    .topbar{background:var(--surface);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:40;padding:12px 16px}
+    .topbar-inner{max-width:1060px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .brand{font-weight:800;color:var(--primary);font-size:1.05rem}
+    .main-tabs,.sub-tabs,.btn-row,.pill-list,.system-steps{display:flex;gap:8px;flex-wrap:wrap}
+    .tab-btn,.sub-btn{border:1px solid var(--border);background:#faf7f2;color:var(--ink);padding:8px 14px;border-radius:999px;font-weight:600;font-size:.88rem;cursor:pointer}
+    .tab-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+    .container{max-width:1060px;margin:24px auto;padding:0 16px}
+    .view{display:none}.view.active{display:block}
+    .hero{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;border-radius:var(--radius);padding:42px 24px;text-align:center;margin-bottom:24px}
+    .hero .badge{display:inline-block;background:rgba(255,255,255,.16);padding:4px 12px;border-radius:999px;font-size:.8rem;margin-bottom:12px}
+    .hero h1{font-size:2rem;margin-bottom:10px}.hero p{max-width:640px;margin:0 auto 20px;opacity:.95}
+    .btn-row{justify-content:center}.btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.9rem;border:none;cursor:pointer}
+    .btn-accent{background:var(--accent);color:#fff}.btn-light{background:#fff;color:var(--primary)}
+    h2.sec-title{font-size:1.25rem;color:var(--primary);margin-bottom:12px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:24px}
+    .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+    .photo-box{height:132px;border-radius:10px;background:repeating-linear-gradient(-45deg,#ece5da,#ece5da 10px,#f7f4ee 10px,#f7f4ee 20px);border:1px dashed #c7beae;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.84rem;margin-bottom:10px;text-align:center}
+    .price{color:var(--accent);font-weight:700;margin-top:6px;font-size:.92rem}.muted{color:var(--muted);font-size:.86rem}
+    .sub-tabs{margin-bottom:16px}.sub-btn{border-radius:8px}
+    .sub-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+    .social-panel{display:none}.social-panel.active{display:block}
+    .mockup-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;max-width:680px}
+    .mockup-header{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+    .avatar{width:52px;height:52px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0}
+    .pill-list{margin-top:12px}.pill{background:#f2ede4;border:1px solid var(--border);padding:5px 10px;border-radius:999px;font-size:.8rem}
+    .chat-bubble{background:#e7f8ee;border:1px solid #bfe8cf;border-radius:10px;padding:12px;margin-top:10px;font-size:.9rem}
+    .system-footer{position:fixed;bottom:0;left:0;right:0;background:#132920;color:#eef4f0;border-top:2px solid var(--accent);padding:12px 16px;z-index:50}
+    .system-footer-inner{max-width:1060px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.84rem}
+    .system-steps{margin-top:4px}.system-steps span{background:rgba(255,255,255,.12);padding:2px 8px;border-radius:6px;font-size:.78rem}
+  </style>
+</head>
+<body>
+  <div class="demo-banner">Apercu conceptuel de prospection (non contractuel) - Donnees provisoires a valider avec la direction du Restaurant La Source.</div>
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">Restaurant La Source - Ayame</div>
+      <div class="main-tabs">
+        <button class="tab-btn active" data-view="site">Site &amp; Menu numerique</button>
+        <button class="tab-btn" data-view="social">Maquettes reseaux &amp; fiches</button>
+      </div>
+    </div>
+  </nav>
+  <main class="container">
+    <section id="view-site" class="view active">
+      <div class="hero">
+        <span class="badge">Ayame - Cuisine ivoirienne</span>
+        <h1>Restaurant La Source</h1>
+        <p>L'authenticite de la cuisine ivoirienne dans un cadre moderne, accueillant et convivial - terrasse et espace evenements.</p>
+        <div class="btn-row">
+          <a class="btn btn-accent" href="#menu-preview">Apercu du menu</a>
+          <a class="btn btn-light" href="#infos-preview">Infos &amp; reservation</a>
+        </div>
+      </div>
+      <h2 class="sec-title">L'experience La Source</h2>
+      <div class="grid">
+        <div class="card"><div class="photo-box">Photo terrasse a integrer</div><h3>Cadre &amp; terrasse</h3><p class="muted">Espace calme et moderne pour repas en famille, entre amis ou entre collegues.</p></div>
+        <div class="card"><div class="photo-box">Photo plats locaux a integrer</div><h3>Cuisine ivoirienne</h3><p class="muted">Plats locaux prepares a la commande, accompagnes de boissons fraiches.</p></div>
+        <div class="card"><div class="photo-box">Photo evenements a integrer</div><h3>Evenements &amp; groupes</h3><p class="muted">Accueil de receptions sur demande (conditions et capacite a confirmer).</p></div>
+      </div>
+      <h2 id="menu-preview" class="sec-title">Apercu du menu numerique (provisoire)</h2>
+      <div class="grid">
+        <div class="card"><h3>Specialite maison #1</h3><p class="muted">Nom, accompagnement et composition a renseigner.</p><p class="price">Tarif FCFA a confirmer</p></div>
+        <div class="card"><h3>Specialite maison #2</h3><p class="muted">Options et portions a confirmer.</p><p class="price">Tarif FCFA a confirmer</p></div>
+        <div class="card"><h3>Boissons &amp; jus locaux</h3><p class="muted">Jus naturels, sodas, bieres et boissons fraiches.</p><p class="price">Tarif FCFA a confirmer</p></div>
+      </div>
+      <h2 id="infos-preview" class="sec-title">Acces, horaires &amp; contact</h2>
+      <div class="grid">
+        <div class="card"><h3>Localisation</h3><p class="muted">Ayame - Fiche Google Maps existante a mettre a jour.</p></div>
+        <div class="card"><h3>Horaires</h3><p class="muted">A confirmer (suivi de fin des travaux).</p></div>
+        <div class="card"><h3>WhatsApp Business</h3><p class="muted">Numero officiel, catalogue et QR code a activer.</p></div>
+      </div>
+    </section>
+    <section id="view-social" class="view">
+      <h2 class="sec-title">Maquettes conceptuelles des 4 canaux</h2>
+      <div class="sub-tabs">
+        <button class="sub-btn active" data-social="fb">Facebook</button>
+        <button class="sub-btn" data-social="tt">TikTok</button>
+        <button class="sub-btn" data-social="gm">Google Maps</button>
+        <button class="sub-btn" data-social="wa">WhatsApp Business</button>
+      </div>
+      <div id="social-fb" class="social-panel active">
+        <div class="mockup-card"><div class="mockup-header"><div class="avatar">LS</div><div><h3>Restaurant La Source - Ayame</h3><p class="muted">Page vitrine - Cuisine ivoirienne - Bouton WhatsApp</p></div></div><div class="photo-box">Banniere &amp; publication type (plats + terrasse)</div><p><strong>Exemple de publication :</strong> Retrouvez nos plats ivoiriens sur notre terrasse a Ayame. Reservations et infos sur WhatsApp.</p><div class="pill-list"><span class="pill">A propos complet</span><span class="pill">Album plats</span><span class="pill">Evenements</span></div></div>
+      </div>
+      <div id="social-tt" class="social-panel">
+        <div class="mockup-card"><div class="mockup-header"><div class="avatar">LS</div><div><h3>@lasource.ayame (apercu)</h3><p class="muted">Decouverte locale - Formats courts 15-30 s</p></div></div><div class="photo-box">Concept video : dressage plat + visite terrasse</div><p><strong>Idees de series :</strong> "3 plats a tester a Ayame", "Ambiance fin de journee", "Preparation d'un evenement".</p></div>
+      </div>
+      <div id="social-gm" class="social-panel">
+        <div class="mockup-card"><div class="mockup-header"><div class="avatar">GM</div><div><h3>Restaurant La Source (Fiche existante a optimiser)</h3><p class="muted">Note &amp; avis a structurer - Itineraire - Appel</p></div></div><div class="photo-box">Galerie photos verifiees (exterieur, salle, plats)</div><p><strong>Actions :</strong> horaires exacts, categories de services, lien menu/WhatsApp, procedure d'avis clients authentiques.</p></div>
+      </div>
+      <div id="social-wa" class="social-panel">
+        <div class="mockup-card"><div class="mockup-header"><div class="avatar">WA</div><div><h3>WhatsApp Business - Comptoir &amp; Reservations</h3><p class="muted">Conversion directe - Catalogue - QR Code</p></div></div><div class="chat-bubble"><strong>Message d'accueil (exemple) :</strong> Bonjour et bienvenue au Restaurant La Source (Ayame). Consultez notre apercu de menu ou indiquez l'heure et le nombre de personnes pour reserver.</div><div class="pill-list"><span class="pill">Reponses rapides</span><span class="pill">Catalogue plats (FCFA)</span><span class="pill">QR code table/caisse</span></div></div>
+      </div>
+    </section>
+  </main>
+  <aside class="system-footer">
+    <div class="system-footer-inner"><div><strong>Systeme numerique propose :</strong> un parcours simple de decouverte vers la commande/reservation.<div class="system-steps"><span>1. TikTok &amp; Facebook (attirer)</span><span>2. Google Maps (retrouver &amp; rassurer)</span><span>3. WhatsApp Business &amp; Menu (convertir)</span></div></div><span class="muted" style="color:#cfe0d6">Deploiement progressif apres validation</span></div>
+  </aside>
+  <script>
+    const mainTabs=document.querySelectorAll('.tab-btn'),views=document.querySelectorAll('.view');
+    mainTabs.forEach(btn=>btn.addEventListener('click',()=>{
+      mainTabs.forEach(b=>b.classList.remove('active'));
+      views.forEach(v=>v.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('view-'+btn.dataset.view).classList.add('active');
+    }));
+    const subTabs=document.querySelectorAll('.sub-btn'),panels=document.querySelectorAll('.social-panel');
+    subTabs.forEach(btn=>btn.addEventListener('click',()=>{
+      subTabs.forEach(b=>b.classList.remove('active'));
+      panels.forEach(p=>p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('social-'+btn.dataset.social).classList.add('active');
+    }));
+  </script>
+</body>
+</html>
